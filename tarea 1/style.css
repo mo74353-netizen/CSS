@@ -1,0 +1,87 @@
+/* ==========================================================================
+   HOJA DE ESTILO ÚNICA (style.css)
+   ========================================================================== */
+
+/* Paso 3: Estilizar la etiqueta body (familia y tamaño de fuente) */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+    color: #202124;
+    background-color: #f8f9fa;
+}
+
+/* Paso 4: Estilizar la etiqueta header (background color) */
+header {
+    background-color: #1a365d; /* Azul oscuro */
+    padding: 30px 20px;
+}
+
+/* Paso 5: Estilizar la etiqueta nav (color de fondo) */
+nav {
+    background-color: #2b6cb0; /* Azul medio */
+    padding: 12px;
+}
+
+/* Paso 7: Estilizar la etiqueta main (color de fondo y tamaño de fuente) */
+main {
+    background-color: #ffffff; /* Fondo blanco para legibilidad */
+    font-size: 18px;           /* Tamaño solicitado */
+    padding: 40px 20px;
+    min-height: 350px;
+}
+
+/* Paso 6: Estilizar la etiqueta li (display y width) */
+li {
+    display: inline-block;     /* Elementos en línea */
+    width: 125px;              /* Ancho específico requerido */
+    text-align: center;
+}
+
+/* Paso 8: Estilizar la etiqueta h1 (alineación, familia de fuente y color) */
+h1 {
+    text-align: center;        /* Centrado */
+    font-family: 'Georgia', serif; /* Familia de fuente distinta */
+    color: #ffffff;            /* Color blanco */
+    margin: 0;
+}
+
+/* Paso 9: Estilizar la etiqueta p (altura de línea) */
+p {
+    line-height: 1.7;          /* Altura de línea para mejorar accesibilidad */
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* Paso 10: Estilizar la etiqueta footer (background color) */
+footer {
+    background-color: #1a365d; /* Mismo tono que el header */
+    padding: 20px;
+    text-align: center;
+}
+
+/* ==========================================================================
+   ESTILOS ADICIONALES PARA PASAR WAVE (Accesibilidad de Enlaces)
+   ========================================================================== */
+nav ul {
+    list-style-type: none;     /* Quita los puntos de la lista */
+    margin: 0;
+    padding: 0;
+}
+
+/* Asegura que los enlaces sobre el fondo azul tengan alto contraste */
+nav a {
+    color: #ffffff;            
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover, nav a:focus {
+    text-decoration: underline; /* Feedback visual para accesibilidad */
+}
+
+footer p {
+    color: #ffffff;            /* Texto blanco sobre el fondo oscuro del footer */
+    margin: 0;
+}
